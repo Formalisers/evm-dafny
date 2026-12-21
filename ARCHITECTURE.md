@@ -45,13 +45,13 @@ The source files including our formalisation of the EVM semantics, the state, ga
 
 ## High Level
 
-- [`evms`](src/dafny/evms) contains modules each of which specify an extension of our EVM with a particular hardfork of users' choice, for example [`berlin.dfy`](src/dafny/evms/berlin.dfy).
+- [`fork.dfy`](src/dafny/core/fork.dfy) specifies the supported hardforks (Berlin, London, Shanghai and Cancun), each as the list of EIPs it enables and the set of opcodes it supports.
 
 - [`opcodes.dfy`](src/dafny/opcodes.dfy) encodes all of the EVM opcodes.
 
 - [`evm.dfy`](src/dafny/evm.dfy) provides a generic mechanism for building extensions on our EVM based on a hardfork of users' choice.
 
-- [`evmstate.dfy`](src/dafny/evmstate.dfy) specifies various EVM states and how to perform operations on them.
+- [`state.dfy`](src/dafny/state.dfy) specifies various EVM states and how to perform operations on them.
 
 - [`bytecode.dfy`](src/dafny/bytecode.dfy) includes the implementation of the EVM opcodes' semantics.
 
@@ -71,7 +71,7 @@ The source files including our formalisation of the EVM semantics, the state, ga
 
 ## Low Level
 
-- [`option.dfy`](src/dafny/util/option.dfy)
+- [`option.dfy`](https://github.com/Consensys/DafnyCrypto/blob/main/src/dafny/util/option.dfy), in the DafnyCrypto submodule (`libs/DafnyCrypto`), provides the `Optional` module.
 - [`bytes.dfy`](src/dafny/util/bytes.dfy) implements an specification of machine bytes together with methods for performing operations on them.
 - [`int.dfy`](src/dafny/util/int.dfy) specifies machine words of various length both signed and unsigned.
 - [`extern.dfy`](src/dafny/util/extern.dfy) interfaces Dafny with Java.

@@ -26,7 +26,7 @@
 
 ### The code and the objective
 
-The example below is a code snippet in [this example file](src/test/dafny/FM-paper.dfy).
+The example below is a code snippet in [this example file](src/test/dafny/proofs/FM-paper.dfy).
 
 First some bytecode is created using the `Code.Create` function from [the EVM module](src/dafny/evm.dfy).
 ```dafny
